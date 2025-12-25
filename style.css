@@ -1,0 +1,638 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  height: 60px;
+  background-color: #fff9f4;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  display: flex;
+  justify-content: space-around;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo img {
+  width: 80px;
+  height: 40px;
+}
+.name {
+  display: flex;
+  align-items: center;
+}
+p {
+  color: #ff8367;
+  font-weight: 500;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  padding-right: 350px;
+}
+p span {
+  color: black;
+}
+ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 40px;
+}
+ul li {
+  text-decoration: none;
+}
+ul li a {
+  color: gray;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 150px;
+}
+ul li a span {
+  color: black;
+}
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+main {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-evenly;
+  /* gap: 100px; */
+}
+main .shoe img {
+  width: 102%;
+  height: 75vh;
+  padding-left: 150px;
+  padding-top: 0px;
+}
+.nike {
+  padding-left: 200px;
+}
+.nike h2 {
+  font-size: 80px;
+  font-family: "Bebas Neue", sans-serif;
+  color: #ff8367;
+  font-weight: 100;
+}
+.nike h2 span {
+  color: #363958;
+}
+.nike p {
+  color: black;
+  font-size: 15px;
+  display: inline;
+  font-weight: 390;
+}
+button {
+  background-color: #3d4ff3;
+  border: none;
+  padding: 10px;
+  border-radius: 3px;
+  color: white;
+  margin-top: 15px;
+  height: 45px;
+  font-size: 15px;
+}
+.casual {
+  width: 100%;
+  background-color: #e5e5e5;
+  padding: 3% 8%;
+}
+.casual .shoes {
+  display: flex;
+  gap: 15px;
+}
+.casual h2 {
+  font-size: 48px;
+  font-family: "Bebas Neue";
+  color: #363958;
+}
+.casual .shoe-cards {
+  width: 33%;
+  background-color: white;
+  padding: 14px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.casual .shoe-cards img {
+  width: 100%;
+}
+.casual .shoe-img {
+  background-color: #e5e5e5;
+  border-radius: 20px;
+}
+.casual .text h4 {
+  font-family: "Roboto", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #363958;
+}
+.casual .text p {
+  color: black;
+  font-size: 15px;
+  display: inline;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.casual .dollar {
+  display: flex;
+  justify-content: space-between;
+}
+.casual .dollar span h4 {
+  color: #ff8367;
+  font-size: 30px;
+  font-weight: 90px;
+}
+
+.FormalShoes {
+  width: 100%;
+  background-color: #e5e5e5;
+  padding: 3% 8%;
+}
+.FormalShoes .shoes {
+  display: flex;
+  gap: 15px;
+}
+.FormalShoes h2 {
+  font-size: 48px;
+  font-family: "Bebas Neue";
+  color: #363958;
+}
+.FormalShoes .shoe-cards {
+  width: 33%;
+  background-color: white;
+  padding: 14px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.FormalShoes img {
+  width: 100%;
+}
+.FormalShoes .shoe-img {
+  background-color: #e5e5e5;
+  border-radius: 20px;
+}
+.FormalShoes .text h4 {
+  font-family: "Roboto", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #363958;
+}
+.FormalShoes .text p {
+  color: black;
+  font-size: 15px;
+  display: inline;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.FormalShoes .dollar {
+  display: flex;
+  justify-content: space-between;
+}
+.FormalShoes span h3 {
+  color: #ff8367;
+  font-size: 30px;
+  font-weight: 90px;
+}
+.shopping {
+  width: 100%;
+  background-color: #e5e5e5;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 8%;
+}
+.shopping .shopping-image {
+  width: 50%;
+}
+
+.shopping .shopping-image img {
+  width: 100%;
+}
+.shopping .content {
+  display: flex;
+  justify-content: flex-end;
+  background-color: white;
+  width: 40%;
+  gap: 40px;
+  align-items: flex-end;
+  padding: 25px;
+  border-radius: 10px;
+}
+.shopping .content .shopping-image {
+  width: 30%;
+}
+.shopping .shopping-image img {
+  width: 100%;
+  margin-left: 90%;
+  margin-top: -80%;
+}
+.shopping .content .house-img img {
+  width: 130%;
+}
+.shopping .text h5 {
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  color: #363958;
+}
+.shopping .text p {
+  color: black;
+  font-size: 15px;
+  display: inline;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+.search-main {
+  width: 100%;
+  background-color: #e5e5e5;
+  display: flex;
+  justify-content: center;
+  height: 50vh;
+}
+.search-main .white-box {
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+  border: none;
+  height: 30vh;
+  width: 80%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 55px;
+  margin-top: 5%;
+}
+.search-main .white-box .search-text h4 {
+  font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  color: #363958;
+  padding-top: 10px;
+}
+.search-main .white-box .search-input input{
+   width: 85%;
+    height: 6vh;
+    font-size: 18px;
+}
+.search-main .white-box .search-input{
+    display: flex;
+    justify-content: center;
+     width: 100%;
+}
+.search-main .white-box .search-input span button{
+  margin-top: -1px;
+}
+.footer-main{
+    width: 100%;
+    height: 30vh;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 4%;
+}
+.footer-featured{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-main .footer-featured h5{
+      font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  color: #363958;
+}
+.footer-main .footer-featured ul{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+.footer-main .footer-featured a{
+    color: black;
+}
+.footer-last-text{
+    
+    display: flex;
+    justify-content: center;
+    padding-left: 300px;
+    height: 10vh;
+    padding-top: 20px;
+}
+.footer-last-text p{
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+}
+.footer-last-text p span{
+    color: #ff8367;
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 480px) {
+  header {
+    width: 148%;
+    height: 40px;
+  }
+  .logo {
+    display: flex;
+   
+    padding-left: 20px;
+  }
+  .logo img {
+    width: 30px;
+    height: 16px;
+  }
+  .name {
+    display: flex;
+    white-space: nowrap;
+  }
+  p {
+    font-size: 9px;
+    padding-left: 0px;
+  }
+  ul {
+    display: none;
+  }
+  .hamburger {
+    display: block !important;
+    position: relative;
+    z-index: 9999;
+    padding-right: 100px;
+    padding-top: 10px;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 100px;
+    /* width: 50px; */
+  }
+  main .shoe {
+    display: flex;
+    /* align-content: center; */
+    justify-content: center;
+    width: 150%;
+  }
+  main .shoe img {
+    width: 300%;
+    padding-right: 3%;
+    height: 65vh;
+  }
+  main .nike {
+    padding-left: 37px;
+  }
+  main .nike h2 {
+    font-size: 92px;
+    padding-right: 0px;
+  }
+  main .nike p {
+    font-size: 15px;
+  }
+  .casual {
+    width: 148%;
+    padding-top: 25px;
+  }
+  .casual h2 {
+    padding-top: 30px;
+    font-size: 70px;
+  }
+  .casual .shoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .casual .shoe-cards {
+    width: 105%;
+  }
+  .casual .shoe-cards img {
+    width: 100%;
+  }
+  .casual .text h4 {
+    font-size: 40px;
+  }
+  .casual .text p {
+    font-size: 20px;
+  }
+  .casual .dollar span h4 {
+    font-size: 40px;
+  }
+  .casual .dollar {
+    display: flex;
+    justify-content: space-between;
+  }
+  .casual .dollar button {
+    width: 30%;
+    margin-bottom: 20px;
+    font-size: 20px;
+    height: 10vh;
+  }
+
+  .FormalShoes {
+    width: 148%;
+  }
+
+  .FormalShoes .shoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .FormalShoes .shoe-cards {
+    width: 105%;
+  }
+  .FormalShoes .shoe-cards img {
+    width: 100%;
+  }
+  .FormalShoes h2 {
+    padding-top: 30px;
+    font-size: 70px;
+  }
+
+  .FormalShoes .text h4 {
+    font-size: 40px;
+  }
+  .FormalShoes .text p {
+    font-size: 20px;
+  }
+  .FormalShoes .dollar span h4 {
+    font-size: 40px;
+  }
+  .FormalShoes .dollar {
+    display: flex;
+    justify-content: space-between;
+  }
+  .FormalShoes .dollar button {
+    width: 30%;
+    margin-bottom: 20px;
+    font-size: 20px;
+    height: 10vh;
+  }
+  .shopping {
+    width: 148%;
+    margin-top: 282px;
+    height: 118vh;
+  }
+  .shopping .shopping-image img {
+          width: 350%;
+        height: 47vh;
+        margin-top: -161%;
+        background-color: #e5e5e5;
+        margin-right: 99%;
+    
+  }
+
+  .shopping .shopping-image {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .shopping .content1 {
+    margin-top: 20%;
+    display: flex;
+    justify-content: flex-end;
+    background-color: white;
+    width: 100%;
+    gap: 40px;
+    align-items: flex-end;
+    padding: 25px;
+    border-radius: 10px;
+    margin-left: -20px;
+    height: 33vh;
+  }
+  .shopping .content1 .house-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .shopping .content1 .house-img img {
+    width: 294%;
+    /* margin-left: 23px;
+    padding-left: 20; */
+  }
+  .shopping .content1 .text h5 {
+    padding-left: 10%;
+  }
+  .shopping .content1 .text p {
+    padding-left: 10%;
+  }
+
+  .shopping .content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 100%;
+    height: 39vh;
+    gap: 10px;
+    margin-left: -19px;
+    margin-top: -1%;
+    /* padding-top: 26%; */
+    border-radius: 10px;
+    padding-bottom: 30px;
+    padding-left: 15%;
+  }
+  .content .house-img .text {
+    margin-top: -20%;
+  }
+
+  .shopping .content .house-img img {
+    padding-left: 75px;
+    width: 60%;
+    padding-top: 18px;
+  }
+  .shopping .content .text h5 {
+    font-size: 30px;
+  }
+  .shopping .content .text p {
+    font-size: 20px;
+  }
+  .search-main {
+  width: 148%;
+  height: 68vh;
+}
+.search-main .white-box{
+width: 94%;
+height: 40vh;
+margin-top: 15%;
+}
+.search-main .white-box .search-text h4{
+    font-size: 35px;
+    padding-top: 20px;
+}
+.search-main .white-box .search-input input{
+   width: 52%;
+    height: 10vh;
+    font-size: 26px;
+}
+.search-main .white-box .search-input span button{
+  margin-top: -1px;
+  height: 10vh;
+  width: 140%;
+  font-size: 20px;
+}
+.footer-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40%;
+    padding-left: 230px;
+    padding-top: 70px;
+}
+.footer-last-text{
+    display: flex;
+    justify-content: flex-end;
+    
+}
+.footer-main .footer-featured h5{
+    font-size: 30px;
+}
+.footer-main .footer-featured ul{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 5px;
+}
+.footer-main .footer-featured a{
+    color: black;
+    font-size: 22px;
+}
+.footer-last-text{
+    
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+      white-space: nowrap;
+}
+.footer-last-text p{
+    font-size: 23px;
+    font-weight: 400;
+padding-top: 850px;
+padding-left: 300px;
+
+}
+}
