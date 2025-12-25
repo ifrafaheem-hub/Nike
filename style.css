@@ -352,7 +352,7 @@ button {
 
 @media screen and (max-width: 480px) {
   header {
-    width: 148%;
+    width: 100%;
     height: 40px;
   }
   .logo {
@@ -369,7 +369,7 @@ button {
     white-space: nowrap;
   }
   p {
-    font-size: 9px;
+    font-size: 11px;
     padding-left: 0px;
   }
   ul {
@@ -379,7 +379,7 @@ button {
     display: block !important;
     position: relative;
     z-index: 9999;
-    padding-right: 100px;
+    padding-right: 150px;
     padding-top: 10px;
   }
   main {
@@ -397,7 +397,7 @@ button {
   }
   main .shoe img {
     width: 300%;
-    padding-right: 3%;
+    padding-right: 43%;
     height: 65vh;
   }
   main .nike {
@@ -411,12 +411,12 @@ button {
     font-size: 15px;
   }
   .casual {
-    width: 148%;
+    width: 100%;
     padding-top: 25px;
   }
   .casual h2 {
     padding-top: 30px;
-    font-size: 70px;
+    font-size: 50px;
   }
   .casual .shoes {
     display: flex;
@@ -431,10 +431,10 @@ button {
     width: 100%;
   }
   .casual .text h4 {
-    font-size: 40px;
+    font-size: 30px;
   }
   .casual .text p {
-    font-size: 20px;
+    font-size: 18px;
   }
   .casual .dollar span h4 {
     font-size: 40px;
@@ -446,12 +446,12 @@ button {
   .casual .dollar button {
     width: 30%;
     margin-bottom: 20px;
-    font-size: 20px;
-    height: 10vh;
+    font-size: 15px;
+    /* height: 10vh; */
   }
 
   .FormalShoes {
-    width: 148%;
+    width: 100%;
   }
 
   .FormalShoes .shoes {
@@ -472,13 +472,13 @@ button {
   }
 
   .FormalShoes .text h4 {
-    font-size: 40px;
+    font-size: 30px;
   }
   .FormalShoes .text p {
-    font-size: 20px;
+    font-size: 18px;
   }
   .FormalShoes .dollar span h4 {
-    font-size: 40px;
+    font-size: 30px;
   }
   .FormalShoes .dollar {
     display: flex;
@@ -487,20 +487,21 @@ button {
   .FormalShoes .dollar button {
     width: 30%;
     margin-bottom: 20px;
-    font-size: 20px;
-    height: 10vh;
+    font-size: 15px;
+    /* height: 10vh; */
   }
   .shopping {
-    width: 148%;
+    width: 100%;
     margin-top: 282px;
     height: 118vh;
   }
   .shopping .shopping-image img {
-          width: 350%;
-        height: 47vh;
-        margin-top: -161%;
+            width: 335%;
+        height: 44vh;
+        margin-top: -227%;
         background-color: #e5e5e5;
         margin-right: 99%;
+    
     
   }
 
@@ -528,7 +529,7 @@ button {
     align-items: center;
   }
   .shopping .content1 .house-img img {
-    width: 294%;
+    width: 30%;
     /* margin-left: 23px;
     padding-left: 20; */
   }
@@ -546,7 +547,7 @@ button {
     align-items: center;
     background-color: white;
     width: 100%;
-    height: 39vh;
+    height: 35vh;
     gap: 10px;
     margin-left: -19px;
     margin-top: -1%;
@@ -560,18 +561,18 @@ button {
   }
 
   .shopping .content .house-img img {
-    padding-left: 75px;
-    width: 60%;
+    padding-left: 86px;
+    width: 53%;
     padding-top: 18px;
   }
   .shopping .content .text h5 {
-    font-size: 30px;
-  }
-  .shopping .content .text p {
     font-size: 20px;
   }
+  .shopping .content .text p {
+    font-size: 15px;
+  }
   .search-main {
-  width: 148%;
+  width: 100%;
   height: 68vh;
 }
 .search-main .white-box{
@@ -580,18 +581,18 @@ height: 40vh;
 margin-top: 15%;
 }
 .search-main .white-box .search-text h4{
-    font-size: 35px;
+    font-size: 25px;
     padding-top: 20px;
 }
 .search-main .white-box .search-input input{
    width: 52%;
-    height: 10vh;
-    font-size: 26px;
+    height: 8vh;
+    font-size: 18px;
 }
 .search-main .white-box .search-input span button{
   margin-top: -1px;
-  height: 10vh;
-  width: 140%;
+  height: 8vh;
+  width: 100%;
   font-size: 20px;
 }
 .footer-main{
@@ -600,8 +601,9 @@ margin-top: 15%;
     align-items: center;
     text-align: center;
     gap: 40%;
-    padding-left: 230px;
+    /* padding-left: 230px; */
     padding-top: 70px;
+    width: 100%;
 }
 .footer-last-text{
     display: flex;
@@ -609,7 +611,7 @@ margin-top: 15%;
     
 }
 .footer-main .footer-featured h5{
-    font-size: 30px;
+    font-size: 20px;
 }
 .footer-main .footer-featured ul{
     display: flex;
@@ -619,7 +621,7 @@ margin-top: 15%;
 }
 .footer-main .footer-featured a{
     color: black;
-    font-size: 22px;
+    font-size: 18px;
 }
 .footer-last-text{
     
@@ -629,10 +631,10 @@ margin-top: 15%;
       white-space: nowrap;
 }
 .footer-last-text p{
-    font-size: 23px;
+    font-size: 18px;
     font-weight: 400;
-padding-top: 850px;
-padding-left: 300px;
+padding-top: 650px;
+padding-left: 60px;
 
 }
 }
